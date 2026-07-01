@@ -1,0 +1,109 @@
+/* Fondo */
+body{
+    background: #f4f7fc;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Título */
+h1{
+    color:#0d6efd;
+    font-weight:700;
+}
+
+.text-muted{
+    font-size:18px;
+}
+
+/* Tarjetas */
+.card{
+    border:none;
+    border-radius:15px;
+    box-shadow:0 6px 15px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card-body h2{
+    font-size:35px;
+    font-weight:bold;
+}
+
+/* Formulario */
+form{
+    background:#ffffff;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 12px rgba(0,0,0,.1);
+}
+
+.form-control{
+    border-radius:10px;
+}
+
+.form-control:focus{
+    border-color:#0d6efd;
+    box-shadow:0 0 8px rgba(13,110,253,.3);
+}
+
+/* Botones */
+.btn-primary{
+    background:#0d6efd;
+    border:none;
+}
+
+.btn-primary:hover{
+    background:#0b5ed7;
+}
+
+.btn-warning{
+    color:white;
+}
+
+.btn-warning:hover{
+    color:white;
+}
+
+.btn-danger:hover{
+    background:#bb2d3b;
+}
+
+/* Tabla */
+table{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,.1);
+}
+
+thead{
+    background:#0d6efd;
+    color:white;
+}
+
+thead th{
+    text-align:center;
+}
+
+tbody td{
+    vertical-align:middle;
+}
+
+tbody tr:hover{
+    background:#eef5ff;
+}
+
+/* Buscador */
+#buscar{
+    border-radius:10px;
+}
+
+/* Footer */
+footer{
+    background:#212529;
+    color:white;
+    padding:20px;
+    margin-top:40px;
+}
